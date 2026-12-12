@@ -1,0 +1,9 @@
+{
+  "name": "pr-bot-server",
+  "version": "3.0.0",
+  "description": "PR BOT JavaScript Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
